@@ -5,8 +5,17 @@
 <section class="controls"><label><span id="modeLabel">โหมด</span><select id="mode"><option value="ai">เล่นกับ AI</option><option value="two">2 ผู้เล่น</option></select></label><label id="levelControl">ระดับ AI<select id="level"><option>Easy</option><option selected>Medium</option><option>Hard</option><option>Expert</option></select></label></section>
 <section class="status"><strong id="status">คุณเล่นฝ่ายขาว</strong><span id="turn">⚪ White</span></section>
 <section id="chessPanel"><div id="chessBoard" class="chess-board"></div><p>แตะหมากแล้วแตะช่องปลายทาง</p></section>
-<section id="goAiWorkspace" class="go-ai-workspace" hidden><div class="go-ai-toolbar"><div><strong>Go · KataGo</strong><small>Web KaTrain · Neural-network engine</small></div><a href="https://sir-teo.github.io/web-katrain/" target="_blank" rel="noopener">เปิด Go workspace เต็มหน้า ↗</a></div><iframe id="goAiFrame" title="Go workspace powered by KataGo" data-src="https://sir-teo.github.io/web-katrain/" loading="lazy" allow="fullscreen; clipboard-read; clipboard-write" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></section>
+<section id="goAiWorkspace" class="go-ai-workspace" hidden>
+  <div class="go-ai-toolbar"><div><strong>Go · KataGo</strong><small>Web KaTrain · Neural-network engine</small></div><span class="go-ai-ready">พร้อมเปิดใช้งาน</span></div>
+  <div class="go-launch-body">
+    <div class="go-launch-icon">⚫</div>
+    <h2>Go workspace</h2>
+    <p>เปิด Web KaTrain ในหน้าเต็มเพื่อใช้งานกระดาน Go และ KataGo Strong Model โดยตรง การเปิดแบบนี้ช่วยให้ Web KaTrain ใช้พื้นที่จัดเก็บโมเดลของตัวเองได้ตามปกติ</p>
+    <button id="openGoWorkspace" class="go-launch-button" type="button">เปิด Web KaTrain ↗</button>
+    <small class="go-launch-note">Board Game Studio จะยังเปิดค้างอยู่ในแท็บเดิม กลับมาได้ทุกเมื่อ</small>
+  </div>
+</section>
 <section id="goPanel" hidden><div class="go-tools"><button data-size="9" class="selected">9×9</button><button data-size="13">13×13</button><button data-size="19">19×19</button><span id="score">ดำ 0 · ขาว 6.5</span></div><div class="go-wrap"><div id="goBoard" class="go-board"></div></div><p>แตะจุดตัดเพื่อวางหมาก</p></section>
-<div class="actions"><button id="undo">↶ ย้อนตา</button><button id="pass" hidden>Pass</button><button id="new">＋ เกมใหม่</button></div>
-<section class="history"><b>ประวัติการเดิน</b><span id="count">0 moves</span><div id="history">ยังไม่มีการเดิน</div></section><footer>Chess: Stockfish · Go AI: KataGo via Web KaTrain · Go 2-player: local board</footer></main>
+<div class="actions" id="actions"><button id="undo">↶ ย้อนตา</button><button id="pass" hidden>Pass</button><button id="new">＋ เกมใหม่</button></div>
+<section class="history" id="historySection"><b>ประวัติการเดิน</b><span id="count">0 moves</span><div id="history">ยังไม่มีการเดิน</div></section><footer>Chess: Stockfish · Go AI: KataGo via Web KaTrain · Go 2-player: local board</footer></main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script><script src="./app.js"></script></body></html>
